@@ -61,6 +61,9 @@ print(res["outputs"][0])
 ## Related projects
 
 - [Magi 3 waitlist](https://muapi.ai/magi-3)
+- [magi-3-mcp](https://github.com/Anil-matcha/magi-3-mcp) — MCP server (runs Magi 2 today)
+- [magi-3-comfyui](https://github.com/Anil-matcha/magi-3-comfyui) — ComfyUI nodes (runs Magi 2 today)
+- [n8n-nodes-magi3](https://github.com/Anil-matcha/n8n-nodes-magi3) — n8n node (runs Magi 2 today)
 - [Magi-2.5-API](https://github.com/Anil-matcha/Magi-2.5-API)
 - [Magi-2-API](https://github.com/Anil-matcha/Magi-2-API)
 - [MuAPI video generation guide](https://muapi.ai/docs/video-generation)
