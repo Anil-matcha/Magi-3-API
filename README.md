@@ -72,3 +72,7 @@ print(res["outputs"][0])
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Hugging Face
+
+- [Magi 3 API on Hugging Face](https://huggingface.co/Muapi/Magi-3-API)
